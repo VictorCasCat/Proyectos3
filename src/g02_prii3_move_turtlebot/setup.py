@@ -22,9 +22,12 @@ setup(
             'pytest',
         ],
     },
+    
     entry_points={
-        'console_scripts': [
-            'draw_number = g02_prii3_move_turtlebot.draw_number:main',
-        ],
-    },
+    'console_scripts': [
+        'draw_number = g02_prii3_move_turtlebot.draw_number:main',
+        'obstacle_controller = g02_prii3_move_turtlebot.obstacle_controller:main',
+        'obstacle_sim = g02_prii3_move_turtlebot.obstacle_sim:main',
+    ],
+},
 )
