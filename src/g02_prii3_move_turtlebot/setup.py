@@ -37,6 +37,9 @@ setup(
         'obstacle_controller = g02_prii3_move_turtlebot.obstacle_controller:main',
         'obstacle_sim = g02_prii3_move_turtlebot.obstacle_sim:main',
         'detect_aruco = g02_prii3_move_turtlebot.detect_aruco:main',
+        'overhead_aruco_detector = g02_prii3_move_turtlebot.overhead_aruco_detector:main',
+        'visit_four_arucos = g02_prii3_move_turtlebot.visit_four_arucos:main',
+        'visual_servoing = g02_prii3_move_turtlebot.visual_servoing:main',
     ],
 },
 )
