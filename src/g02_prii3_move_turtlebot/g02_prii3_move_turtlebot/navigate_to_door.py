@@ -133,7 +133,7 @@ class NavigateToDoor(Node):
             'Robot en la puerta. Esperando ArUco ID 5...'
         )
 
-        # Esperar hasta detectar el ArUco
+
         while not self.aruco_detected:
             rclpy.spin_once(self, timeout_sec=0.2)
 
@@ -141,7 +141,6 @@ class NavigateToDoor(Node):
             'ArUco ID 5 confirmado. Navegando al destino final.'
         )
 
-        # SEGUNDO OBJETIVO
         if not self.send_goal(
             final_x,
             final_y,
